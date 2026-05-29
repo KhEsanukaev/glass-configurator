@@ -135,7 +135,10 @@ function buildHoles(width, height, selectedFittings) {
   }
   if (
     selectedFittings.some(
-      (item) => item.id === "locks" || item.category === "lock",
+      (item) =>
+        item.id === "locks" ||
+        item.category === "lock" ||
+        item.category === "glass_lock",
     )
   ) {
     holes.push({ x: width / 2, y: height / 4, r: 20 });

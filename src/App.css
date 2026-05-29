@@ -206,6 +206,124 @@
   display: block;
 }
 
+.fittings-selector-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.fittings-catalog-link {
+  font-size: 0.85rem;
+  color: #2563eb;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.fittings-catalog-link:hover {
+  text-decoration: underline;
+}
+
+.fittings-source-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.fittings-source-note a {
+  color: #2563eb;
+}
+
+.fittings-filters {
+  display: grid;
+  gap: 10px;
+}
+
+.fittings-filters input,
+.fittings-filters select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.fittings-loading,
+.fittings-empty {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.fittings-list {
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.fitting-item-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fitting-item-name {
+  font-weight: 600;
+  color: #1f2937;
+  line-height: 1.35;
+}
+
+.fitting-item-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.fitting-sku {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.fitting-price {
+  color: #059669;
+  font-weight: 600;
+}
+
+.fitting-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.fitting-badge-tcmo {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.fitting-source-link {
+  font-size: 0.82rem;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.fitting-source-link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 760px) {
+  .fittings-filters {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
 .input-description {
   margin: 0;
   font-size: 0.8rem;

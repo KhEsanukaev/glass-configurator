@@ -1,7 +1,9 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  baseURL: process.env.REACT_APP_API_BASE_URL
+    ? `${process.env.REACT_APP_API_BASE_URL}/api`
+    : "http://localhost:5001/api",
 });
 
 // Функция для отправки результатов расчета на сервер
@@ -25,8 +27,8 @@ export const deleteCalculation = (id) => {
 };
 
 // Функция для получения всей фурнитуры с фото
-export const getFittings = () => {
-  return API.get("/fittings");
+export const getFittings = (params = {}) => {
+  return API.get("/fittings", { params });
 };
 
 // Функция для получения одной фурнитуры
